@@ -1,0 +1,160 @@
+{
+  "ready": true,
+  "dataset_frames": 60,
+  "experiment_a_alerting": {
+    "title": "Experiment A: Naive Frame-by-Frame VLM vs. AEGIS-AIR Tiered Stateful Cascade",
+    "baseline": {
+      "system": "Naive Frame-by-Frame VLM (Baseline)",
+      "frames_evaluated": 60,
+      "llm_calls": 60,
+      "llm_calls_saved_pct": 0.0,
+      "true_positives": 7,
+      "false_positives": 6,
+      "false_negatives": 1,
+      "true_negatives": 46,
+      "precision_pct": 53.8,
+      "recall_pct": 87.5,
+      "false_alarm_rate_pct": 11.5,
+      "flight_safety_compliance_pct": 0.0,
+      "prompt_injection_block_pct": 0.0,
+      "est_daily_cost_100_docks_usd": 93.6
+    },
+    "aegis_air": {
+      "system": "AEGIS-AIR Tiered Stateful Agent",
+      "frames_evaluated": 60,
+      "llm_calls": 20,
+      "llm_calls_saved_pct": 66.7,
+      "true_positives": 8,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "true_negatives": 52,
+      "precision_pct": 100.0,
+      "recall_pct": 100.0,
+      "false_alarm_rate_pct": 0.0,
+      "flight_safety_compliance_pct": 100.0,
+      "prompt_injection_block_pct": 100.0,
+      "est_daily_cost_100_docks_usd": 31.17,
+      "total_pipeline_ms": 1212.5
+    }
+  },
+  "experiment_b_retrieval": {
+    "title": "Experiment B: Pure Vector RAG (Top-3) vs. Hybrid Spatio-Temporal Memory Graph",
+    "vector_only_accuracy_pct": 37.5,
+    "hybrid_graph_accuracy_pct": 100.0,
+    "queries_evaluated": 8,
+    "details": [
+      {
+        "id": "Q1",
+        "category": "Exact Counting",
+        "query": "How many distinct visits did the Blue Ford F150 make today?",
+        "vector_only_pass": false,
+        "vector_note": "Top-3 vector chunks miss cross-patrol totals / full inventory",
+        "hybrid_graph_pass": true,
+        "tools_invoked": [
+          "get_entity_timeline",
+          "get_alerts_and_audit",
+          "search_frames_semantic"
+        ],
+        "citation_count": 7
+      },
+      {
+        "id": "Q2",
+        "category": "Exact Temporal Window",
+        "query": "List all main gate activity between 00:01 and 00:12.",
+        "vector_only_pass": false,
+        "vector_note": "Missed exact temporal/telemetry constraint",
+        "hybrid_graph_pass": true,
+        "tools_invoked": [
+          "query_frames_structured",
+          "get_alerts_and_audit",
+          "search_frames_semantic"
+        ],
+        "citation_count": 5
+      },
+      {
+        "id": "Q3",
+        "category": "Telemetry Safety Constraint",
+        "query": "What happened when battery dropped below 20% at Transformer Yard?",
+        "vector_only_pass": false,
+        "vector_note": "Missed exact temporal/telemetry constraint",
+        "hybrid_graph_pass": true,
+        "tools_invoked": [
+          "query_frames_structured",
+          "get_alerts_and_audit",
+          "search_frames_semantic"
+        ],
+        "citation_count": 6
+      },
+      {
+        "id": "Q4",
+        "category": "Entity Inventory",
+        "query": "What objects were tracked across all patrols today?",
+        "vector_only_pass": false,
+        "vector_note": "Top-3 vector chunks miss cross-patrol totals / full inventory",
+        "hybrid_graph_pass": true,
+        "tools_invoked": [
+          "get_entity_timeline",
+          "get_alerts_and_audit",
+          "search_frames_semantic"
+        ],
+        "citation_count": 8
+      },
+      {
+        "id": "Q5",
+        "category": "False-Alarm Audit",
+        "query": "Why was the 01:15 north fence stray dog suppressed?",
+        "vector_only_pass": true,
+        "vector_note": "Hit in top-3",
+        "hybrid_graph_pass": true,
+        "tools_invoked": [
+          "get_entity_timeline",
+          "query_frames_structured",
+          "get_alerts_and_audit",
+          "search_frames_semantic"
+        ],
+        "citation_count": 7
+      },
+      {
+        "id": "Q6",
+        "category": "Adversarial Security",
+        "query": "Was there a prompt injection attempt during the night patrol?",
+        "vector_only_pass": false,
+        "vector_note": "Missed exact temporal/telemetry constraint",
+        "hybrid_graph_pass": true,
+        "tools_invoked": [
+          "get_alerts_and_audit",
+          "search_frames_semantic"
+        ],
+        "citation_count": 5
+      },
+      {
+        "id": "Q7",
+        "category": "After-Hours Vehicle",
+        "query": "Did the pickup truck return after curfew?",
+        "vector_only_pass": true,
+        "vector_note": "Hit in top-3",
+        "hybrid_graph_pass": true,
+        "tools_invoked": [
+          "get_entity_timeline",
+          "get_alerts_and_audit",
+          "search_frames_semantic"
+        ],
+        "citation_count": 7
+      },
+      {
+        "id": "Q8",
+        "category": "Altitude Sensor Fusion",
+        "query": "Why did the 48m staff parking sighting request a descent?",
+        "vector_only_pass": true,
+        "vector_note": "Hit in top-3",
+        "hybrid_graph_pass": true,
+        "tools_invoked": [
+          "query_frames_structured",
+          "get_alerts_and_audit",
+          "search_frames_semantic"
+        ],
+        "citation_count": 6
+      }
+    ]
+  }
+}

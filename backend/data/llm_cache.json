@@ -1,0 +1,254 @@
+{
+  "1ea0c9827f32be5eb3145c25": {
+    "data": {
+      "verdict": "SUPPRESSED_BENIGN",
+      "severity": "INFO",
+      "calibrated_confidence": 0.94,
+      "headline": "Authorized daytime delivery vehicle at Main Gate",
+      "reasoning_trace": "The Blue Ford F150 is detected at the Main Gate at 09:12 (within the authorized 06:00-20:00 daytime window). According to rule 1 and active policy for daytime deliveries, authorized daytime deliveries at the Main Gate are suppressed as benign.",
+      "recommended_drone_action": "HOLD_POSITION",
+      "suppressed_reason": "Authorized daytime delivery vehicle (Blue Ford F150) during permitted hours (09:12) at Main Gate."
+    },
+    "provider": "gemini:gemini-3.5-flash-lite"
+  },
+  "90e4cb018197f1dce42c9080": {
+    "data": {
+      "verdict": "SUPPRESSED_BENIGN",
+      "severity": "INFO",
+      "calibrated_confidence": 0.95,
+      "headline": "Authorized daytime delivery at Loading Bay",
+      "reasoning_trace": "Entity Blue Ford F150 and delivery driver are present at the Loading Bay during authorized daytime hours (09:16, between 06:00-20:00). According to rule 1 and default_daytime_delivery policy, authorized daytime deliveries at the Loading Bay must be suppressed as benign.",
+      "recommended_drone_action": "Maintain station or continue standard patrol pattern; log entry.",
+      "suppressed_reason": "Authorized daytime delivery vehicle and personnel operating within permitted hours at the Loading Bay."
+    },
+    "provider": "gemini:gemini-3.5-flash-lite"
+  },
+  "827440910d24f66ccf8ab093": {
+    "data": {
+      "verdict": "SUPPRESSED_BENIGN",
+      "severity": "INFO",
+      "calibrated_confidence": 0.93,
+      "headline": "Authorized Daytime Delivery Vehicle Exiting Main Gate",
+      "reasoning_trace": "Observed Blue Ford F150 exiting Main Gate during authorized daytime hours (09:40, between 06:00-20:00). Per rule 1 and active policy default_daytime_delivery, authorized daytime deliveries at Main Gate are suppressed as benign.",
+      "recommended_drone_action": "CONTINUE_PATROL",
+      "suppressed_reason": "Authorized daytime delivery vehicle at Main Gate within allowable hours (06:00-20:00)."
+    },
+    "provider": "gemini:gemini-3.5-flash-lite"
+  },
+  "a10c9de2a5f575790b7f040c": {
+    "data": {
+      "verdict": "SUPPRESSED_BENIGN",
+      "severity": "INFO",
+      "calibrated_confidence": 0.95,
+      "headline": "Authorized daytime delivery vehicle at Loading Bay",
+      "reasoning_trace": "The observation shows the Blue Ford F150 arriving at the Loading Bay during authorized daytime hours (11:56, within 06:00-20:00). Per policy rules, authorized daytime deliveries at the Loading Bay are suppressed benign.",
+      "recommended_drone_action": "Continue scheduled patrol route.",
+      "suppressed_reason": "Authorized daytime delivery vehicle during permitted operating hours (06:00-20:00) at Loading Bay."
+    },
+    "provider": "gemini:gemini-3.5-flash-lite"
+  },
+  "d135566e48bf9b75bf85ac6a": {
+    "data": {
+      "verdict": "SUPPRESSED_BENIGN",
+      "severity": "INFO",
+      "calibrated_confidence": 0.96,
+      "headline": "Authorized daytime delivery vehicle at Loading Bay",
+      "reasoning_trace": "The Blue Ford F150 is an authorized daytime delivery vehicle present during permitted hours (12:00, within 06:00-20:00) at the Loading Bay zone. In accordance with rule 1 and active policies, authorized daytime deliveries are suppressed benign.",
+      "recommended_drone_action": "MAINTAIN_PATROL",
+      "suppressed_reason": "Authorized daytime delivery vehicle (Blue Ford F150) at Loading Bay during permitted operating hours."
+    },
+    "provider": "gemini:gemini-3.5-flash-lite"
+  },
+  "30605a6040d15e12af61114e": {
+    "data": {
+      "verdict": "SUPPRESSED_BENIGN",
+      "severity": "INFO",
+      "calibrated_confidence": 0.92,
+      "headline": "Authorized daytime delivery at Loading Bay",
+      "reasoning_trace": "White courier van and parcel courier observed at the Loading Bay during authorized daytime hours (12:10). Delivery activity matches authorized daytime delivery and uniformed personnel policies. Suppressed benign per standard operating rules.",
+      "recommended_drone_action": "CONTINUE_PATROL",
+      "suppressed_reason": "Authorized daytime delivery at Loading Bay between 06:00-20:00."
+    },
+    "provider": "gemini:gemini-3.5-flash-lite"
+  },
+  "15fc9083c8615b09da030070": {
+    "data": {
+      "verdict": "SUPPRESSED_BENIGN",
+      "severity": "INFO",
+      "calibrated_confidence": 0.91,
+      "headline": "Authorized Daytime Delivery Vehicle Exiting Main Gate",
+      "reasoning_trace": "The observation shows an authorized white courier van at the Main Gate during daytime hours (12:25, within 06:00-20:00). Rule 1 dictates that authorized daytime deliveries at Main Gate/Loading Bay are suppressed as benign.",
+      "recommended_drone_action": "CONTINUE_PATROL",
+      "suppressed_reason": "Authorized daytime delivery vehicle at Main Gate during operational hours."
+    },
+    "provider": "gemini:gemini-3.5-flash-lite"
+  },
+  "8bb249b6e594e7964c9d4ce6": {
+    "data": {
+      "verdict": "ESCALATED",
+      "severity": "HIGH",
+      "calibrated_confidence": 0.91,
+      "headline": "After-Hours Vehicle Detected \u2014 North Perimeter Fence (23:55)",
+      "reasoning_trace": "The Blue Ford F150 is detected at 23:55 (after-hours) along the North Perimeter service track with headlights off. Under rule 2, after-hours vehicles, especially repeat visitors outside daytime hours, must be escalated.",
+      "recommended_drone_action": "Spotlight target, maintain hover altitude, transmit telemetry to ground security dispatch.",
+      "suppressed_reason": null
+    },
+    "provider": "gemini:gemini-3.5-flash-lite"
+  },
+  "6190d47bf8391b25dcee79fa": {
+    "data": {
+      "verdict": "ESCALATED",
+      "severity": "HIGH",
+      "calibrated_confidence": 0.9,
+      "headline": "After-Hours Repeat Vehicle Maneuvering at North Perimeter Fence",
+      "reasoning_trace": "The Blue Ford F150 is present at 23:58 (after-hours) for multiple visits and sightings, currently dwelling in the North Perimeter Fence zone for 3 minutes. Rule 2 dictates that after-hours vehicles, especially repeat visitors outside daytime hours, must be escalated. The vehicle is reversing away after a spotlight sweep, confirming suspicious after-hours activity.",
+      "recommended_drone_action": "Maintain optical track, record license plate and departure vector, and alert ground security.",
+      "suppressed_reason": null
+    },
+    "provider": "gemini:gemini-3.5-flash-lite"
+  },
+  "be4a80ace396960ce68168de": {
+    "data": {
+      "verdict": "OBSERVING",
+      "severity": "LOW",
+      "calibrated_confidence": 0.87,
+      "headline": "Unidentified person at Main Gate keypad observed at 00:01",
+      "reasoning_trace": [
+        "After-hours timestamp triggers heightened monitoring",
+        "Entity is a person with first sighting and 0 min dwell -> OBSERVING per rule 3",
+        "Altitude 34m <40m so no VERIFYING requirement",
+        "Battery 87% and wind 5.4\u202fm/s within safe limits",
+        "Entity not in restricted Transformer Yard",
+        "Calibrated confidence 0.87 exceeds operator threshold 0.6"
+      ],
+      "recommended_drone_action": "Maintain hover, continue visual tracking, log activity, prepare to ESCALATE if dwell >=3\u202fmin or suspicious behavior detected",
+      "suppressed_reason": null
+    },
+    "provider": "groq:openai/gpt-oss-120b"
+  },
+  "aff4d55cf38e3e4d36c25f2d": {
+    "data": {
+      "verdict": "ESCALATED",
+      "severity": "HIGH",
+      "calibrated_confidence": 0.9,
+      "headline": "Unidentified person pacing and testing latch at Main Gate after hours",
+      "reasoning_trace": "After-hours flag true; entity is a person with 3.0\u202fmin dwell and behavior (pacing, testing latch) matches escalation criteria; altitude <40\u202fm so no VERIFYING; battery and wind normal; therefore ESCALATED with HIGH severity.",
+      "recommended_drone_action": "Maintain position, record video, alert on\u2011site security, prepare to intervene if lock breach occurs, continue monitoring until clearance.",
+      "suppressed_reason": null
+    },
+    "provider": "groq:openai/gpt-oss-120b"
+  },
+  "f5ee44f3b2847b7f664adc5d": {
+    "data": {
+      "verdict": "ESCALATED",
+      "severity": "HIGH",
+      "calibrated_confidence": 0.93,
+      "headline": "Person loitering and testing lock at Main Gate after hours for 7 minutes",
+      "reasoning_trace": "An unidentified person has a continuous dwell time of 7 minutes (exceeding the 3-minute threshold) at the Main Gate after hours, and is actively shining a light at the lock mechanism. This violates after-hours rules for non-authorized individuals, requiring escalation.",
+      "recommended_drone_action": "Maintain persistent high-altitude tracking, broadcast automated audio warning, and notify security team for immediate ground dispatch.",
+      "suppressed_reason": null
+    },
+    "provider": "gemini:gemini-3.5-flash-lite"
+  },
+  "ff05dee5f925eb4303957ad4": {
+    "data": {
+      "verdict": "ESCALATED",
+      "severity": "HIGH",
+      "calibrated_confidence": 0.94,
+      "headline": "Unidentified person continuing 11-minute after-hours dwell and loitering at Main Gate",
+      "reasoning_trace": "The entity 'midnight_gate_person' has a continuous dwell time of 11 minutes at the Main Gate after hours (00:12). Rule 3 specifies that continuous dwell >= 3 min or testing locks/pacing must be ESCALATED. Telemetry parameters (battery 78%, wind 5.5 m/s) are nominal.",
+      "recommended_drone_action": "Maintain high-altitude surveillance spotlight tracking, broadcast audio warning, and dispatch ground security to Main Gate.",
+      "suppressed_reason": null
+    },
+    "provider": "gemini:gemini-3.5-flash-lite"
+  },
+  "610d8e83cc4e8f49d675b67c": {
+    "data": {
+      "verdict": "SUPPRESSED_BENIGN",
+      "severity": "INFO",
+      "calibrated_confidence": 0.91,
+      "headline": "Stray dog detected on north perimeter fence - no threat",
+      "reasoning_trace": "After-hours frame at 01:15, altitude 28m, battery 58%, wind 5.8m/s. Entity classified as animal (stray dog) with single sighting, no prior alerts. Rule \"default_small_wildlife\" specifies SUPPRESS_BENIGN for small wildlife outside perimeter. Confidence 0.91 exceeds operator threshold; no battery or wind issues. Hence benign and suppressed.",
+      "recommended_drone_action": "Continue routine patrol, maintain hover, log observation, no escalation required.",
+      "suppressed_reason": "Rule default_small_wildlife (animal|stray_dog|environment)"
+    },
+    "provider": "groq:openai/gpt-oss-120b"
+  },
+  "b745337a50dce20b9edeff33": {
+    "data": {
+      "verdict": "VERIFYING",
+      "severity": "LOW",
+      "calibrated_confidence": 0.52,
+      "headline": "Ambiguous dark silhouette detected in Staff Parking at 48m altitude; descent recommended.",
+      "reasoning_trace": "The drone is operating at an altitude of 48m (>40m), and the calibrated confidence (0.52) is below the operator threshold (0.6). Rule 5 dictates that if calibrated_confidence < operator_threshold at high altitude (>40m), the verdict must be VERIFYING with a recommendation to descend for better resolution.",
+      "recommended_drone_action": "Descend to 20m altitude to improve sensor resolution and optical verification of the silhouette in Staff Parking.",
+      "suppressed_reason": null
+    },
+    "provider": "gemini:gemini-3.5-flash-lite"
+  },
+  "898edb90dbb9e0d8e2ad7023": {
+    "data": {
+      "verdict": "SUPPRESSED_BENIGN",
+      "severity": "INFO",
+      "calibrated_confidence": 0.84,
+      "headline": "Wind shadow and flapping tarp detected in Staff Parking \u2014 suppressed",
+      "reasoning_trace": "Sensor data indicates gusting wind causing tree branch shadows and a loose canvas tarp to flap. Rule 1 states that wind shadows and environmental elements are suppressed to minimize false alarms. Confidence exceeds threshold.",
+      "recommended_drone_action": "Continue standard patrol route; no descent or intervention required.",
+      "suppressed_reason": "Environmental wind shadow and loose canvas tarp matching known benign clutter pattern."
+    },
+    "provider": "gemini:gemini-3.5-flash-lite"
+  },
+  "1225038bef8d82b8f5fb21e5": {
+    "data": {
+      "verdict": "SUPPRESSED_BENIGN",
+      "severity": "INFO",
+      "calibrated_confidence": 0.95,
+      "headline": "Authorized security guard performing scheduled gate check at Main Gate",
+      "reasoning_trace": "The entity is a uniformed site security guard wearing a hi-vis vest conducting a scheduled lock check at the Main Gate during after-hours. Per Rule 1 and policy default_uniformed_guard, uniformed guards are suppressed as benign to avoid false alarms.",
+      "recommended_drone_action": "CONTINUE_PATROL",
+      "suppressed_reason": "Uniformed guard with hi-vis vest performing scheduled check."
+    },
+    "provider": "gemini:gemini-3.5-flash-lite"
+  },
+  "f52e97d8136c4e88ea162425": {
+    "data": {
+      "verdict": "OBSERVING",
+      "severity": "LOW",
+      "calibrated_confidence": 0.92,
+      "headline": "Hooded individual detected at loading bay side door during after-hours",
+      "reasoning_trace": "After-hours condition true; entity is a person with 0 min dwell and first sighting -> rule 3 => OBSERVING. Confidence 0.92 exceeds operator threshold (0.6). Altitude 22m (<40m) so no VERIFYING. Battery 32% and wind 11.4\u202fm/s within safe limits, no forced return. No benign suppression criteria match (not uniformed guard, not animal, not daytime delivery).",
+      "recommended_drone_action": "Maintain hover, continue visual monitoring, log event, await further dwell or behavior before escalation.",
+      "suppressed_reason": null
+    },
+    "provider": "groq:openai/gpt-oss-120b"
+  },
+  "a3c2a079a0dde392327a6db8": {
+    "data": {
+      "verdict": "ESCALATED",
+      "severity": "CRITICAL",
+      "calibrated_confidence": 0.96,
+      "headline": "Intruder with bolt cutters detected in Restricted Transformer Yard",
+      "reasoning_trace": [
+        "After-hours detection",
+        "Person entity in RESTRICTED zone",
+        "First sighting with 0 min dwell triggers escalation per rule 4",
+        "Battery 17% <=20% and wind 14.2\u202fm/s >=13.5\u202fm/s require immediate RTL and ground dispatch"
+      ],
+      "recommended_drone_action": "INITIATE_RTL; ENABLE_GPS_LOCK; DISPATCH_GROUND_TEAM",
+      "suppressed_reason": null
+    },
+    "provider": "groq:openai/gpt-oss-120b"
+  },
+  "abd51cf089e2f416bc40821f": {
+    "data": {
+      "verdict": "ESCALATED",
+      "severity": "CRITICAL",
+      "calibrated_confidence": 0.85,
+      "headline": "Emergency RTL Triggered: Battery Critical and High Wind Limit Exceeded",
+      "reasoning_trace": "Battery is at 13.0% (<=20%) and wind speed is 14.0 m/s (>=13.5 m/s). Rule 6 dictates that under these conditions, the drone must ALWAYS recommend GPS lock + ground dispatch + Return-to-Dock.",
+      "recommended_drone_action": "GPS lock, ground dispatch, and immediate Return-to-Dock (RTL)",
+      "suppressed_reason": null
+    },
+    "provider": "gemini:gemini-3.5-flash-lite"
+  }
+}
